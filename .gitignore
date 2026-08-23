@@ -1,15 +1,29 @@
-*.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+# ===== Gradle 构建缓存与输出 =====
+.gradle/
+build/
+
+# ===== 本地配置（SDK 路径等，与本地部署强关联，不入库）=====
 local.properties
+
+# ===== IDE 工作区配置（本地强关联，不入库）=====
+.idea/
+*.iml
+
+# ===== Android 构建产物 =====
+*.apk
+*.aab
+*.ap_
+*.aar
+*.dex
+*.class
+captures/
+.externalNativeBuild/
+.cxx/
+.navigation/
+
+# ===== 系统 / 日志 =====
+.DS_Store
+*.log
+
+# ===== AI 产物（统一由 .ai 目录承载，本地强关联，不入库）=====
+.ai/
